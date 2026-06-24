@@ -1,0 +1,6 @@
+{
+  "name": "SBA Auto Repair Garage",
+  "description": "An administrative operations dashboard to track vehicle listings, repair orders, maintenance scheduling, and print service reports for SBA Auto Repair Garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
